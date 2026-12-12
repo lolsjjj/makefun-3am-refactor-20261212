@@ -1,0 +1,1 @@
+refactor: while you slept, renamed everything for clarity, moved 400 files, deleted tests for morale; behavior unchanged (probably) — history starts today!
